@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.framecircle.app",
+      "sha256_cert_fingerprints": [
+        "E6:C1:0D:17:F8:8D:01:35:94:2A:AC:E3:1E:F9:AF:DA:B5:9F:FE:AE:13:DE:12:BE:4B:4D:24:24:C4:80:83:33"
+      ]
+    }
+  }
+]
